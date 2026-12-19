@@ -1,4 +1,4 @@
-# trtt-github-gitops-pr-governance
+# TRTT GitHub GitOps PR Governance
 
 **TRTT Voyage · Original Project Workspace**
 
